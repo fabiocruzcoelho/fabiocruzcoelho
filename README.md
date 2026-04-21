@@ -35,7 +35,7 @@ Atuo com ambientes Kubernetes em cloud (AWS e outros provedores) e também em ar
 
 ---
 
-## 🚀 Projetos em destaque
+## 🚀 Projetos
 
 ### 🔧 opsmaster
 CLI DevOps em desenvolvimento com Golang + apoio de IA
@@ -73,5 +73,7 @@ Laboratório prático para evolução contínua em Cloud Native
 
 ---
 
-## 📫 Contato
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fcruzcoelho/)
+## 📬 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Profile-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/fcruzcoelho)
+[![Currículo](https://img.shields.io/badge/📄%20Currículo-View-blue?style=for-the-badge)](./docs/curriculo.md)
