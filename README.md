@@ -1,16 +1,77 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Fábio Coelho
 
-<!--
-**fabiocruzcoelho/fabiocruzcoelho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 DevOps Engineer | SRE | Kubernetes | Automação  
 
-Here are some ideas to get you started:
+💡 +15 anos em infraestrutura, focado em criar plataformas confiáveis, escaláveis e automatizadas  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧠 Sobre mim
+
+Sou Engenheiro DevOps/SRE com forte atuação em automação, observabilidade e entrega contínua.
+
+Tenho foco em:
+
+- ⚙️ Automação de infraestrutura e padronização de ambientes  
+- 🚀 Aceleração do ciclo de entrega (CI/CD + GitOps)  
+- 📊 Observabilidade e confiabilidade (SRE)  
+- 💰 Eficiência operacional e redução de custos (FinOps)  
+
+Atuo com ambientes Kubernetes em cloud (AWS e outros provedores) e também em arquiteturas híbridas (cloud + on-premise), aplicando práticas de **Infraestrutura como Código, automação e segurança desde o início**, com foco em escalabilidade e confiabilidade.
+
+---
+
+## ⚙️ Stack principal
+
+☸️ Kubernetes • Helm • Argo CD • GitOps  
+🏗️ Terraform • Terragrunt • Ansible • Vault  
+🚀 CI/CD: GitHub Actions • GitLab CI  
+📊 Observabilidade: Prometheus • Loki • Tempo • Mimir • Grafana  
+🌐 API Gateway: Kong (REST / gRPC)  
+
+💻 Automação:
+- Shell Script para tarefas operacionais  
+- Go (Golang) com apoio de IA para desenvolvimento de ferramentas e automações mais robustas  
+
+---
+
+## 🚀 Projetos em destaque
+
+### 🔧 opsmaster
+CLI DevOps em desenvolvimento com Golang + apoio de IA
+
+- Multi-ambiente  
+- Integração com Kubernetes contexts  
+- Automação de Helm (lint / plan / deploy)  
+- Suporte a múltiplos values e secrets (SOPS)  
+
+---
+
+### 🏠 Homelab
+Laboratório prático para evolução contínua em Cloud Native
+
+- Infraestrutura baseada em Proxmox  
+- Cluster Kubernetes com Talos Linux  
+- GitOps com ArgoCD  
+- Estudos e implementação de tecnologias CNCF  
+- Observabilidade completa (Prometheus, Loki, Tempo)  
+
+---
+
+## 🧩 O que me diferencia
+
+- 🔄 Transformo processos manuais em automações confiáveis  
+- 📦 Estruturo ambientes replicáveis, auditáveis e escaláveis  
+- 🤝 Forte colaboração entre times de Dev e Ops  
+- ⚡ Evolução constante — aplicando rapidamente novas tecnologias em cenários reais  
+
+---
+
+## 📊 Estatísticas
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fabiocruzcoelho&show_icons=true&theme=dark)
+
+---
+
+## 📫 Contato
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fcruzcoelho/)
